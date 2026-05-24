@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+chmod 700 ./.compile
+./.compile
+echo "moving reifetch to /usr/bin/reifetch. . . "
+sudo mv build/reifetch /usr/bin/reifetch
